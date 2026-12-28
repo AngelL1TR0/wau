@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+appsettings.*.local.json
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Entorno
+.env
